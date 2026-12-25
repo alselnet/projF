@@ -1,5 +1,5 @@
- // 各回答は result.js のカテゴリ番号に対応しています。
-// "14g" と "14f" は God of War と FF7 を区別するためのタグです。
+ // Chaque réponse renvoie aux numéros de catégorie de result.js.
+// "14g" et "14f" permettent de distinguer God of War de FF7.
 const q = (question, ...answers) => ({
   question,
   answers: answers.map(([text, ...tags]) => ({
@@ -9,53 +9,53 @@ const q = (question, ...answers) => ({
 });
 
 const QUESTIONS = [
-  q("自由な夜の時間。今、どんな気分？",
-    ["物語の世界にどっぷり浸りたい", 1],
-    ["勝つまで反射神経を試したい", 8, 10],
-    ["気楽にのんびり楽しみたい", 13, 19]),
+  q("Une soirée libre. De quoi as-tu envie ?",
+    ["Me plonger à fond dans une histoire", 1],
+    ["Tester mes réflexes jusqu’à la victoire", 8, 10],
+    ["Me détendre sans aucune pression", 13, 19]),
 
-  q("ゲームをクリアしたあと、心に残るものは？",
-    ["音楽", 2],
-    ["愛着の湧いたキャラクター", 4],
-    ["世界に隠された秘密", 5]),
+  q("Qu’est-ce qui te reste en tête après avoir fini un jeu ?",
+    ["La musique", 2],
+    ["Les personnages auxquels je me suis attaché", 4],
+    ["Les secrets de son univers", 5]),
 
-  q("暗い廊下の奥から、不思議な音が聞こえる。",
-    ["ドキドキする。このスリルがたまらない", 3],
-    ["何が原因なのか、確かめずにはいられない", 17],
-    ["外に出て、何かを作りたい", 11, 19]),
+  q("Un bruit étrange résonne au fond d’un couloir sombre.",
+    ["Mon cœur s’emballe, et j’adore ça", 3],
+    ["Il faut absolument que je découvre d’où ça vient", 17],
+    ["Je préfère sortir et construire quelque chose", 11, 19]),
 
-  q("次に遊ぶなら、どんなゲーム？",
-    ["みんなが話題にしている大作", 6],
-    ["隠れた名作インディーゲーム", 7],
-    ["自分なりの遊び方を見つけられるゲーム", 11, 9]),
+  q("À quel jeu joues-tu en premier ?",
+    ["Le grand titre dont tout le monde parle", 6],
+    ["Une petite pépite indépendante", 7],
+    ["Un jeu où je peux inventer ma façon de jouer", 11, 9]),
 
-  q("目の前に、とてつもなく大きな山がそびえている。",
-    ["一歩ずつ、足場を確かめながら登る", 18],
-    ["頂上にはきっとボスがいる。望むところだ", 8, 15],
-    ["なぜそこにあるのか、じっくり考える", 9, 17]),
+  q("Une immense montagne se dresse devant toi.",
+    ["Je la gravis, une prise après l’autre", 18],
+    ["Il y a sûrement un boss au sommet. Tant mieux.", 8, 15],
+    ["Pourquoi est-elle là ? Laisse-moi réfléchir", 9, 17]),
 
-  q("戦闘はどんな感覚が理想？",
-    ["接近戦で、重く激しい一撃を叩き込む", "14g", 10],
-    ["チームを率いて、戦う仲間を切り替える", "14f", 4],
-    ["一手ずつ考えるパズルのような戦い", 9]),
+  q("Quelles sensations doit procurer un combat ?",
+    ["Des coups lourds et brutaux, au corps à corps", "14g", 10],
+    ["Mener une équipe et passer d’un combattant à l’autre", "14f", 4],
+    ["Comme un puzzle où je planifie chaque coup", 9]),
 
-  q("誰かの運命が、あなたの手に委ねられている。",
-    ["自分の選択で物語を変えたい", 12, 16],
-    ["よく練られた物語をじっくり味わいたい", 1, 4],
-    ["船旅や釣りをのんびり楽しんでもいい？", 13, 18]),
+  q("Le destin de quelqu’un est entre tes mains.",
+    ["Mes choix doivent changer l’histoire", 12, 16],
+    ["Je préfère vivre une histoire bien écrite", 1, 4],
+    ["Je peux juste partir naviguer et pêcher ?", 13, 18]),
 
-  q("探索する楽しさは、どこにある？",
-    ["見つけるたびに強くなれること", 15],
-    ["古代の歴史の謎を解き明かすこと", 5, 17],
-    ["静かな景色と、旅そのもの", 18, 13]),
+  q("Qu’est-ce qui rend l’exploration intéressante ?",
+    ["Devenir plus fort à chaque découverte", 15],
+    ["Reconstituer une histoire ancienne", 5, 17],
+    ["Les paysages paisibles et le voyage lui-même", 18, 13]),
 
-  q("理想の過ごし方を選んで。",
-    ["自分だけの王国や拠点を運営する", 19, 12],
-    ["ゲームを圧倒するコンボを組み立てる", 11, 9],
-    ["背筋が凍るようなスリラーを楽しむ", 3, 1]),
+  q("Choisis ton passe-temps idéal.",
+    ["Diriger mon petit royaume ou mon repaire", 19, 12],
+    ["Construire un combo qui casse le jeu", 11, 9],
+    ["Un thriller qui me donne des frissons", 3, 1]),
 
-  q("最後に、次のゲームに欠かせないものは？",
-    ["迫力満点のアクションと素晴らしい音楽", 10, 2],
-    ["小さなスタジオが生み出す本格的な難関", 8, 7],
-    ["何時間でも研究したくなる奥深い世界", 5, 16]),
+  q("Enfin, ton prochain jeu doit absolument avoir…",
+    ["De l’action spectaculaire et une superbe musique", 10, 2],
+    ["Un vrai défi signé par un petit studio", 8, 7],
+    ["Un univers assez riche pour l’étudier pendant des heures", 5, 16]),
 ];

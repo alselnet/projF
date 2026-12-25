@@ -33,7 +33,7 @@ function showResult() {
   endScreen.hidden = false;
   const game = getResult(chosen);
   showCover(game);
-  resultEl.textContent = `${game.title} のゲームキーが当たりました！！プレゼントを受け取るには、担当のクリスマスエルフに連絡してください。メリークリスマス！`;
+  resultEl.textContent = `Félicitations, tu gagnes une clé pour le jeu ${game.title} ! Joyeux noël !`;
   resultEl.focus();
 }
 
